@@ -1,0 +1,12 @@
+let r;
+var h = (o) => {
+    if (!r) {
+        const n = o.forwardRef(({color: t = "currentColor", size: e = 24, ...f}, i) => {
+            return o.createElement("svg", {ref: i, xmlns: "http://www.w3.org/2000/svg", width: e, height: e, viewBox: "0 0 24 24", fill: "none", stroke: t, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", ...f}, o.createElement("path", {d: "M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.42 19.42 0 0 1-3.33-2.67m-2.67-3.34a19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91"}), o.createElement("line", {x1: "23", y1: "1", x2: "1", y2: "23"}));
+        });
+        n.displayName = "PhoneOff",r = n;
+    }
+    return r;
+};
+const __FramerMetadata__ = {exports: {default: {type: "reactComponent", slots: [], annotations: {framerContractVersion: "1"}}, __FramerMetadata__: {type: "variable"}}};
+export { __FramerMetadata__, h as default };

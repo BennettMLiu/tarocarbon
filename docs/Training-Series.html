@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Agricultural Training Series | Taro Carbon</title>
+<meta name="description" content="Free hands-on Saturday classes for Oʻahu farmers on soil health, USDA programs, farm resilience, Hawaiian farming practices and carbon credits. January 16 to February 13, 2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agricultural Training Series | Taro Carbon">
+<meta property="og:description" content="Free hands-on Saturday classes for Oʻahu farmers. Come to the classes you want. January 16 to February 13, 2027.">
+<meta property="og:image" content="https://tarocarbon.com/assets/training-hero-1000.jpg">
+<meta property="og:url" content="https://tarocarbon.com/Training-Series">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tarocarbon.com/Training-Series">
+<link rel="icon" href="/_ext/framerusercontent.com/assets/n1gPT2YNPxkqGVM7Rjuo1dxwEiM.png">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+  :root {
+    --bg: rgb(31, 32, 32);
+    --black: #000;
+    --cream: rgb(226, 221, 201);
+    --green: rgb(42, 181, 116);
+    --brown: rgb(69, 57, 49);
+    --card: #000;
+    --muted: rgba(255, 255, 255, 0.72);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: #fff; -webkit-font-smoothing: antialiased; }
+  body { font-family: "Inter", sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+
+  /* header (matches the project pages) */
+  .nav { position: absolute; inset: 0 0 auto 0; z-index: 5; height: 125px; display: flex; align-items: center; justify-content: space-between; padding: 0 48px 0 28px; }
+  .brand { display: flex; align-items: center; gap: 21px; }
+  .brand img { width: 46px; height: 44px; }
+  .brand span { font-family: "Actor", sans-serif; font-size: 25px; line-height: 30px; }
+  .links { display: flex; align-items: center; gap: 40px; }
+  .links a { font-family: "Chivo", sans-serif; font-size: 20px; font-weight: 500; line-height: 40px; transition: opacity .2s; }
+  .links a:last-child { font-weight: 400; }
+  .links a:hover { opacity: .7; }
+
+  /* hero */
+  .hero { position: relative; min-height: 623px; display: flex; align-items: flex-end; overflow: hidden; }
+  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 35%, rgba(0,0,0,.55) 100%); }
+  .hero-text { position: relative; z-index: 2; padding: 160px 44px 70px; max-width: 900px; }
+  .hero h1 { margin: 0; font-family: "Lora", serif; font-weight: 700; font-size: 80px; line-height: 96px; }
+  .hero p { margin: 22px 0 0; font-family: "Chivo", sans-serif; font-size: 22px; line-height: 32px; max-width: 640px; }
+  .appear { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .appear.d2 { animation-delay: .15s; }
+  @keyframes rise { from { opacity: .001; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+
+  /* sections */
+  section { padding: 90px 44px; }
+  .wrap { max-width: 1250px; margin: 0 auto; }
+  .label { font-family: "Chivo", sans-serif; font-size: 30px; line-height: 33px; letter-spacing: 1.2px; text-transform: uppercase; margin: 0 0 16px; }
+  h2 { font-family: "Playfair", serif; font-weight: 600; font-size: 60px; line-height: 72px; color: var(--cream); margin: 0; padding-top: 14px; border-top: 1px solid #fff; display: inline-block; min-width: min(100%, 880px); }
+  .body { font-size: 18px; line-height: 36px; }
+  .body p { margin: 0 0 18px; }
+  .grid-2 { display: grid; grid-template-columns: 340px 1fr; gap: 80px; align-items: start; }
+
+  .callouts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+  .callout { background: var(--card); border-radius: 10px; padding: 26px 24px; }
+  .callout strong { display: block; font-family: "Chivo", sans-serif; font-weight: 400; font-size: 25px; line-height: 30px; color: var(--green); margin-bottom: 8px; }
+  .callout span { font-size: 17px; line-height: 28px; color: var(--muted); }
+
+  .partners { background: var(--black); }
+  .partner-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; }
+  .partner { border-top: 1px solid rgba(255,255,255,.35); padding-top: 22px; }
+  .partner h3 { font-family: "Playfair", serif; font-weight: 400; font-size: 34px; line-height: 40.8px; color: var(--cream); margin: 0 0 14px; }
+  .partner p { margin: 0; font-size: 18px; line-height: 32px; }
+
+  .classes { display: grid; gap: 28px; margin-top: 48px; }
+  .class { display: grid; grid-template-columns: 220px 1fr; background: var(--card); border-radius: 10px; overflow: hidden; }
+  .class-date { background: var(--brown); padding: 28px 24px; font-family: "Chivo", sans-serif; }
+  .class-date .n { font-family: "Lora", serif; font-weight: 700; font-size: 56px; line-height: 60px; color: var(--cream); }
+  .class-date .d { font-size: 20px; line-height: 26px; margin-top: 10px; text-transform: uppercase; letter-spacing: .6px; }
+  .class-body { padding: 28px 32px 30px; }
+  .class-body h3 { font-family: "Playfair", serif; font-weight: 400; font-size: 34px; line-height: 40.8px; color: var(--cream); margin: 0 0 12px; }
+  .class-body p { margin: 0 0 12px; font-size: 18px; line-height: 32px; }
+  .class-body .hands { color: var(--muted); }
+  .class-body .takeaway { margin: 18px 0 0; padding: 12px 16px; border-left: 4px solid var(--green); background: rgba(42,181,116,.12); font-family: "Chivo", sans-serif; font-size: 19px; line-height: 28px; }
+
+  .sched { width: 100%; border-collapse: collapse; margin-top: 44px; font-size: 18px; line-height: 28px; }
+  .sched th { text-align: left; font-family: "Chivo", sans-serif; font-weight: 400; font-size: 16px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); padding: 0 16px 14px 0; border-bottom: 1px solid #fff; }
+  .sched td { padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.2); vertical-align: top; }
+  .sched td:first-child { font-family: "Chivo", sans-serif; white-space: nowrap; }
+  .sched a { border-bottom: 1px solid var(--green); }
+  .sched a:hover { color: var(--green); }
+  .note { margin-top: 22px; font-size: 17px; line-height: 28px; color: var(--muted); }
+
+  .rsvp { background: var(--bg); text-align: center; }
+  .rsvp h2 { min-width: 0; }
+  .rsvp .body { max-width: 720px; margin: 26px auto 0; }
+  .buttons { display: inline-flex; margin-top: 30px; border-radius: 10px; overflow: hidden; }
+  .buttons a { display: flex; align-items: center; justify-content: center; height: 72px; padding: 0 34px; font-family: "Chivo", sans-serif; font-size: 25px; line-height: 30px; text-transform: uppercase; transition: filter .2s; }
+  .buttons a:hover { filter: brightness(1.12); }
+  .btn-green { background: var(--green); }
+  .btn-brown { background: var(--brown); }
+
+  /* footer (matches the project pages) */
+  footer { background: var(--black); height: 234px; position: relative; padding: 35px 26px; border-top: 1px solid #111; }
+  footer nav a { display: block; font-family: "Chivo", sans-serif; font-size: 20px; line-height: 24px; margin-bottom: 11px; width: max-content; }
+  footer nav a:hover { opacity: .7; }
+  footer .big-logo { position: absolute; right: 21px; bottom: 21px; width: 334px; }
+
+  @media (max-width: 1199px) {
+    .nav { padding: 0 28px; }
+    .hero h1 { font-size: 64px; line-height: 76px; }
+    .grid-2 { grid-template-columns: 1fr; gap: 24px; }
+    .partner-grid, .callouts { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 809px) {
+    .nav { padding: 0 24px 0 19px; }
+    .brand { gap: 15px; }
+    .brand span { font-size: 22px; line-height: 26.4px; }
+    .links a:not(.keep) { display: none; }
+    .links a.keep { font-weight: 400; line-height: 24px; }
+    .hero { min-height: 600px; }
+    .hero-text { padding: 150px 21px 48px; }
+    .hero h1 { font-size: 44px; line-height: 53px; }
+    .hero p { font-size: 19px; line-height: 28px; }
+    section { padding: 64px 22px; }
+    .label { font-size: 24px; }
+    h2 { font-size: 40px; line-height: 50px; }
+    .class { grid-template-columns: 1fr; }
+    .class-date { display: flex; align-items: baseline; gap: 14px; padding: 18px 22px; }
+    .class-date .n { font-size: 40px; line-height: 44px; }
+    .class-date .d { margin: 0; }
+    .class-body { padding: 22px 22px 24px; }
+    .class-body h3 { font-size: 28px; line-height: 34px; }
+    .sched thead { display: none; }
+    .sched tr { display: block; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
+    .sched td { display: block; padding: 2px 0; border: 0; }
+    .sched td:nth-child(2) { font-family: "Playfair", serif; font-size: 24px; line-height: 32px; color: var(--cream); padding: 4px 0; }
+    .buttons { flex-direction: column; width: 100%; }
+    .buttons a { font-size: 21px; height: 64px; }
+    footer .big-logo { width: 180px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .appear { animation: none; } }
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><img src="/_ext/framerusercontent.com/assets/n1gPT2YNPxkqGVM7Rjuo1dxwEiM.png" alt="Logo"><span>Taro Carbon</span></a>
+  <nav class="links">
+    <a href="./">HOME</a>
+    <a class="keep" href="./#pro">PROJECTS</a>
+    <a href="./Contact">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <img src="/assets/training-hero.jpg" srcset="/assets/training-hero-1000.jpg 1000w, /assets/training-hero.jpg 2400w" sizes="100vw" alt="Farmers harvesting a field">
+    <div class="hero-text">
+      <h1 class="appear">Agricultural Training Series</h1>
+      <p class="appear d2">Free hands-on Saturday classes for Oʻahu farmers. January 16 to February 13, 2027 in Wahiawā and Waimānalo.</p>
+    </div>
+  </div>
+
+  <section id="program">
+    <div class="wrap grid-2">
+      <div><p class="label">Program</p></div>
+      <div class="body">
+        <h2>Tools you can use on your farm the next day</h2>
+        <p style="margin-top:28px">The Agricultural Training Series is five Saturdays of hands-on classes for farmers and ranchers on Oʻahu. You test soil yourself and learn how to register your farm with the USDA. You also meet growers who are dealing with the same floods and storms.</p>
+        <p>Pick the classes that fit your farm. You don't have to attend all five. Every class is free.</p>
+        <p>The series is open to new and experienced growers. Many farmers on the island are running their own land for the first time. Each class gives you a clear first step to take when you get home.</p>
+      </div>
+    </div>
+    <div class="wrap callouts">
+      <div class="callout"><strong>Free</strong><span>Funded by a USDA NIFA grant. Lunch, snacks and drinks are provided.</span></div>
+      <div class="callout"><strong>Choose your classes</strong><span>Come to one class or all five. RSVP for the Saturdays you plan to attend.</span></div>
+      <div class="callout"><strong>Hands-on</strong><span>Soil tests, microscope work, grant tools and a fishpond restoration field trip.</span></div>
+    </div>
+  </section>
+
+  <section class="partners" id="partners">
+    <div class="wrap">
+      <p class="label">Partners</p>
+      <h2>Who runs the series</h2>
+      <div class="partner-grid">
+        <div class="partner">
+          <h3>Friends of Waimānalo</h3>
+          <p>Friends of Waimānalo is a 501(c)(3) nonprofit that runs workforce development, trades training, regenerative agriculture and Hawaiian cultural education programs. Friends of Waimānalo leads the series and holds the grant.</p>
+        </div>
+        <div class="partner">
+          <h3>USDA NIFA</h3>
+          <p>The USDA National Institute of Food and Agriculture funds the series so farmers can attend for free.</p>
+        </div>
+        <div class="partner">
+          <h3>Taro Carbon</h3>
+          <p>Taro Carbon is a nonprofit that teaches soil health, climate-smart agriculture and carbon markets to underserved farmers, veterans and Indigenous communities. Taro Carbon wrote the course materials and teaches the classes with guest speakers from Oʻahu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="classes">
+    <div class="wrap">
+      <p class="label">Classes</p>
+      <h2>What each Saturday covers</h2>
+      <div class="body" style="margin-top:28px; max-width:880px">
+        <p>Each Saturday covers one topic from morning to late afternoon. Lunch is a chance to talk with instructors and other growers. Each class ends with a short quiz and survey. Your answers shape the next round of classes.</p>
+      </div>
+      <div class="classes">
+        <article class="class">
+          <div class="class-date"><div class="n">16</div><div class="d">Sat, Jan</div></div>
+          <div class="class-body">
+            <h3>Soil Health 101</h3>
+            <p>Learn what is in your soil and how to improve the soil. The day covers soil chemistry and nutrients, the life in your soil, pH and moisture, and how to build healthy soil over time.</p>
+            <p class="hands">In class you run a mason jar texture test, try at-home pH and nutrient kits, do a worm count and look at living soil under a microscope.</p>
+            <p class="takeaway">You'll leave knowing how to start testing your own soil.</p>
+          </div>
+        </article>
+        <article class="class">
+          <div class="class-date"><div class="n">23</div><div class="d">Sat, Jan</div></div>
+          <div class="class-body">
+            <h3>USDA and NRCS Farm Resources</h3>
+            <p>Meet local USDA and NRCS agents and find out which programs fit your farm. Registering your farm with the USDA Farm Service Agency is the first step. Registration opens up programs like EQIP that help pay for hoop houses, irrigation, cover crops and equipment.</p>
+            <p class="hands">Christian Zuckerman applied for USDA conservation programs for his own farm and will share how he did it. You also practice on grants.gov and use AI to describe your project in a grant application. You'll try free tools like COMET-Planner and Web Soil Survey too.</p>
+            <p class="takeaway">You'll leave knowing how to start registering your farm with the USDA.</p>
+          </div>
+        </article>
+        <article class="class">
+          <div class="class-date"><div class="n">30</div><div class="d">Sat, Jan</div></div>
+          <div class="class-body">
+            <h3>Building Farm Resilience</h3>
+            <p>Look at climate projections for Hawaiʻi and what the projections mean for your crops. You find the parts of your operation most at risk from floods and storms. Then you plan how to protect those parts.</p>
+            <p class="hands">Friends of Waimānalo leads an afternoon session on finding critical resources through your community. A network of growers can share equipment, information and grant applications after a storm.</p>
+            <p class="takeaway">You'll leave knowing your farm's biggest risks and who to call for help.</p>
+          </div>
+        </article>
+        <article class="class">
+          <div class="class-date"><div class="n">6</div><div class="d">Sat, Feb</div></div>
+          <div class="class-body">
+            <h3>Hawaiian Cultural Farming Practices</h3>
+            <p>The morning covers the history of Hawaiian farming practices. After lunch the class travels to Kaiʻona Beach for hands-on fishpond and limu restoration.</p>
+            <p class="takeaway">You'll leave having worked on fishpond and limu restoration yourself.</p>
+          </div>
+        </article>
+        <article class="class">
+          <div class="class-date"><div class="n">13</div><div class="d">Sat, Feb</div></div>
+          <div class="class-body">
+            <h3>Carbon Credits 101</h3>
+            <p>Learn what a carbon credit is and how carbon markets work. The day covers how to plan a carbon project and how results get measured and verified. Local biochar partners join the class. The day ends with a session on making compost.</p>
+            <p class="takeaway">You'll leave understanding what carbon markets could mean for your farm.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="partners" id="schedule">
+    <div class="wrap">
+      <p class="label">Schedule</p>
+      <h2>Dates and locations</h2>
+      <table class="sched">
+        <thead><tr><th>Date</th><th>Class</th><th>Time</th><th>Location</th></tr></thead>
+        <tbody>
+          <tr><td>Sat, Jan 16, 2027</td><td>Soil Health 101</td><td>9:30 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Whitmore+Village+Wahiawa+HI" target="_blank" rel="noopener">Whitmore Village, Wahiawā</a></td></tr>
+          <tr><td>Sat, Jan 23, 2027</td><td>USDA and NRCS Farm Resources</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Whitmore+Village+Wahiawa+HI" target="_blank" rel="noopener">Whitmore Village, Wahiawā</a></td></tr>
+          <tr><td>Sat, Jan 30, 2027</td><td>Building Farm Resilience</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
+          <tr><td>Sat, Feb 6, 2027</td><td>Hawaiian Cultural Farming Practices</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Oluolu+St+Waimanalo+HI+96795" target="_blank" rel="noopener">Oluolu St, Waimānalo</a> (morning) and Kaiʻona Beach (afternoon)</td></tr>
+          <tr><td>Sat, Feb 13, 2027</td><td>Carbon Credits 101</td><td>10 am to 4:30 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
+        </tbody>
+      </table>
+      <p class="note">Lunch, snacks and drinks are provided at every class.</p>
+    </div>
+  </section>
+
+  <section class="rsvp" id="rsvp">
+    <div class="wrap">
+      <p class="label">RSVP</p>
+      <h2>Save your seat</h2>
+      <div class="body">
+        <p>RSVP for the classes you plan to attend so we know how many lunches to order. Questions about the classes? Send us a message. We'll get back to you within 1 to 3 business days.</p>
+      </div>
+      <div class="buttons">
+        <a class="btn-green" href="https://forms.gle/W9ccJX9oLsUbiGx28" target="_blank" rel="noopener">RSVP on Google Forms</a>
+        <a class="btn-brown" href="./Contact">Contact us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <nav>
+    <a href="./">Home</a>
+    <a href="./">Projects</a>
+    <a href="./Contact">Contact</a>
+  </nav>
+  <img class="big-logo" src="/_ext/framerusercontent.com/images/sd-1024/6qwzogIvqAqOhPPxGqyYN5qyW8.png" alt="Taro Carbon">
+</footer>
+</body>
+</html>
