@@ -8,291 +8,439 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Agricultural Training Series | Taro Carbon">
 <meta property="og:description" content="Free hands-on Saturday classes for Oʻahu farmers. Come to the classes you want. January 16 to February 13, 2027.">
-<meta property="og:image" content="https://tarocarbon.com/assets/training-hero-1000.jpg">
+<meta property="og:image" content="https://tarocarbon.com/assets/training/hero-field.jpg">
 <meta property="og:url" content="https://tarocarbon.com/Training-Series">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://tarocarbon.com/Training-Series">
 <link rel="icon" href="/_ext/framerusercontent.com/assets/n1gPT2YNPxkqGVM7Rjuo1dxwEiM.png">
 <link rel="stylesheet" href="/assets/fonts.css">
 <style>
-  :root {
-    --bg: rgb(31, 32, 32);
-    --black: #000;
-    --cream: rgb(226, 221, 201);
-    --green: rgb(42, 181, 116);
-    --brown: rgb(69, 57, 49);
-    --card: #000;
-    --muted: rgba(255, 255, 255, 0.72);
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: #fff; -webkit-font-smoothing: antialiased; }
-  body { font-family: "Inter", sans-serif; }
-  a { color: inherit; text-decoration: none; }
-  img { display: block; max-width: 100%; }
+body{margin:0;background:#1F2020}
+a{color:#FDFBF3}a:hover{opacity:.88}
+.row{display:flex;flex-wrap:wrap;gap:24px 48px;padding:36px 0;border-top:1px solid rgba(253,251,243,.2)}
+.cellx{padding:18px 16px 18px 0;border-top:1px solid rgba(253,251,243,.2);font-size:15px;line-height:1.45;color:#D8D5CB;vertical-align:top;text-align:left}
 
-  /* header (matches the project pages) */
-  .nav { position: absolute; inset: 0 0 auto 0; z-index: 5; height: 125px; display: flex; align-items: center; justify-content: space-between; padding: 0 48px 0 28px; }
-  .brand { display: flex; align-items: center; gap: 21px; }
-  .brand img { width: 46px; height: 44px; }
-  .brand span { font-family: "Actor", sans-serif; font-size: 25px; line-height: 30px; }
-  .links { display: flex; align-items: center; gap: 40px; }
-  .links a { font-family: "Chivo", sans-serif; font-size: 20px; font-weight: 500; line-height: 40px; transition: opacity .2s; }
-  .links a:last-child { font-weight: 400; }
-  .links a:hover { opacity: .7; }
-
-  /* hero */
-  .hero { position: relative; min-height: 623px; display: flex; align-items: flex-end; overflow: hidden; }
-  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
-  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.15) 35%, rgba(0,0,0,.55) 100%); }
-  .hero-text { position: relative; z-index: 2; padding: 160px 44px 70px; max-width: 900px; }
-  .hero h1 { margin: 0; font-family: "Lora", serif; font-weight: 700; font-size: 80px; line-height: 96px; }
-  .hero p { margin: 22px 0 0; font-family: "Chivo", sans-serif; font-size: 22px; line-height: 32px; max-width: 640px; }
-  .appear { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
-  .appear.d2 { animation-delay: .15s; }
-  @keyframes rise { from { opacity: .001; transform: translateY(24px); } to { opacity: 1; transform: none; } }
-
-  /* sections */
-  section { padding: 90px 44px; }
-  .wrap { max-width: 1250px; margin: 0 auto; }
-  .label { font-family: "Chivo", sans-serif; font-size: 30px; line-height: 33px; letter-spacing: 1.2px; text-transform: uppercase; margin: 0 0 16px; }
-  h2 { font-family: "Playfair", serif; font-weight: 600; font-size: 60px; line-height: 72px; color: var(--cream); margin: 0; padding-top: 14px; border-top: 1px solid #fff; display: inline-block; min-width: min(100%, 880px); }
-  .body { font-size: 18px; line-height: 36px; }
-  .body p { margin: 0 0 18px; }
-  .grid-2 { display: grid; grid-template-columns: 340px 1fr; gap: 80px; align-items: start; }
-
-  .callouts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
-  .callout { background: var(--card); border-radius: 10px; padding: 26px 24px; }
-  .callout strong { display: block; font-family: "Chivo", sans-serif; font-weight: 400; font-size: 25px; line-height: 30px; color: var(--green); margin-bottom: 8px; }
-  .callout span { font-size: 17px; line-height: 28px; color: var(--muted); }
-
-  .partners { background: var(--black); }
-  .partner-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; }
-  .partner { border-top: 1px solid rgba(255,255,255,.35); padding-top: 22px; }
-  .partner h3 { font-family: "Playfair", serif; font-weight: 400; font-size: 34px; line-height: 40.8px; color: var(--cream); margin: 0 0 14px; }
-  .partner p { margin: 0; font-size: 18px; line-height: 32px; }
-
-  .classes { display: grid; gap: 28px; margin-top: 48px; }
-  .class { display: grid; grid-template-columns: 220px 1fr; background: var(--card); border-radius: 10px; overflow: hidden; }
-  .class-date { background: var(--brown); padding: 28px 24px; font-family: "Chivo", sans-serif; }
-  .class-date .n { font-family: "Lora", serif; font-weight: 700; font-size: 56px; line-height: 60px; color: var(--cream); }
-  .class-date .d { font-size: 20px; line-height: 26px; margin-top: 10px; text-transform: uppercase; letter-spacing: .6px; }
-  .class-body { padding: 28px 32px 30px; }
-  .class-body h3 { font-family: "Playfair", serif; font-weight: 400; font-size: 34px; line-height: 40.8px; color: var(--cream); margin: 0 0 12px; }
-  .class-body p { margin: 0 0 12px; font-size: 18px; line-height: 32px; }
-  .class-body .hands { color: var(--muted); }
-  .class-body .takeaway { margin: 18px 0 0; padding: 12px 16px; border-left: 4px solid var(--green); background: rgba(42,181,116,.12); font-family: "Chivo", sans-serif; font-size: 19px; line-height: 28px; }
-
-  .sched { width: 100%; border-collapse: collapse; margin-top: 44px; font-size: 18px; line-height: 28px; }
-  .sched th { text-align: left; font-family: "Chivo", sans-serif; font-weight: 400; font-size: 16px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); padding: 0 16px 14px 0; border-bottom: 1px solid #fff; }
-  .sched td { padding: 20px 16px 20px 0; border-bottom: 1px solid rgba(255,255,255,.2); vertical-align: top; }
-  .sched td:first-child { font-family: "Chivo", sans-serif; white-space: nowrap; }
-  .sched a { border-bottom: 1px solid var(--green); }
-  .sched a:hover { color: var(--green); }
-  .note { margin-top: 22px; font-size: 17px; line-height: 28px; color: var(--muted); }
-
-  .rsvp { background: var(--bg); text-align: center; }
-  .rsvp h2 { min-width: 0; }
-  .rsvp .body { max-width: 720px; margin: 26px auto 0; }
-  .buttons { display: inline-flex; margin-top: 30px; border-radius: 10px; overflow: hidden; }
-  .buttons a { display: flex; align-items: center; justify-content: center; height: 72px; padding: 0 34px; font-family: "Chivo", sans-serif; font-size: 25px; line-height: 30px; text-transform: uppercase; transition: filter .2s; }
-  .buttons a:hover { filter: brightness(1.12); }
-  .btn-green { background: var(--green); }
-  .btn-brown { background: var(--brown); }
-
-  /* footer (matches the project pages) */
-  footer { background: var(--black); height: 234px; position: relative; padding: 35px 26px; border-top: 1px solid #111; }
-  footer nav a { display: block; font-family: "Chivo", sans-serif; font-size: 20px; line-height: 24px; margin-bottom: 11px; width: max-content; }
-  footer nav a:hover { opacity: .7; }
-  footer .big-logo { position: absolute; right: 21px; bottom: 21px; width: 334px; }
-
-  @media (max-width: 1199px) {
-    .nav { padding: 0 28px; }
-    .hero h1 { font-size: 64px; line-height: 76px; }
-    .grid-2 { grid-template-columns: 1fr; gap: 24px; }
-    .partner-grid, .callouts { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 809px) {
-    .nav { padding: 0 24px 0 19px; }
-    .brand { gap: 15px; }
-    .brand span { font-size: 22px; line-height: 26.4px; }
-    .links a:not(.keep) { display: none; }
-    .links a.keep { font-weight: 400; line-height: 24px; }
-    .hero { min-height: 600px; }
-    .hero-text { padding: 150px 21px 48px; }
-    .hero h1 { font-size: 44px; line-height: 53px; }
-    .hero p { font-size: 19px; line-height: 28px; }
-    section { padding: 64px 22px; }
-    .label { font-size: 24px; }
-    h2 { font-size: 40px; line-height: 50px; }
-    .class { grid-template-columns: 1fr; }
-    .class-date { display: flex; align-items: baseline; gap: 14px; padding: 18px 22px; }
-    .class-date .n { font-size: 40px; line-height: 44px; }
-    .class-date .d { margin: 0; }
-    .class-body { padding: 22px 22px 24px; }
-    .class-body h3 { font-size: 28px; line-height: 34px; }
-    .sched thead { display: none; }
-    .sched tr { display: block; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
-    .sched td { display: block; padding: 2px 0; border: 0; }
-    .sched td:nth-child(2) { font-family: "Playfair", serif; font-size: 24px; line-height: 32px; color: var(--cream); padding: 4px 0; }
-    .buttons { flex-direction: column; width: 100%; }
-    .buttons a { font-size: 21px; height: 64px; }
-    footer .big-logo { width: 180px; }
-  }
-  @media (prefers-reduced-motion: reduce) { .appear { animation: none; } }
+*{box-sizing:border-box}
+img{max-width:100%}
+@media (max-width:949px){
+  div[style*="repeat(6, minmax(0, 1fr))"]{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (max-width:649px){
+  header[style*="min-height: 760px"]{min-height:620px!important}
+  nav[style*="padding: 40px 48px 0"]{padding:24px 20px 0!important}
+  nav div[style*="gap: 40px"]{gap:20px!important;font-size:13px!important}
+  div[style*="padding: 0 48px 72px"]{padding:0 20px 48px!important}
+  h1{font-size:40px!important}
+  header p[style*="font-size: 20px"]{font-size:17px!important}
+  section[style*="padding: 104px 48px"]{padding:64px 20px!important}
+  section[style*="padding: 0 48px 112px"]{padding:0 20px 72px!important}
+  h2[style*="font-size: 54px"]{font-size:40px!important}
+  h2[style*="font-size: 60px"]{font-size:42px!important}
+  h3[style*="font-size: 32px"]{font-size:26px!important}
+  div[style*="grid-template-columns: 150px"]{grid-template-columns:118px minmax(0,1fr)!important;gap:12px!important}
+  div[style*="repeat(6, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  div[style*="minmax(200px, 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:36px 20px!important}
+  div[style*="minmax(200px, 1fr)"] img{width:120px!important;height:120px!important}
+  div[style*="flex: 1 1 420px"],div[style*="flex: 2 1 520px"],div[style*="flex: 1 1 320px"]{flex-basis:100%!important}
+  div[style*="flex: 1 1 320px"]{justify-content:flex-start!important}
+  footer{padding:32px 20px!important}
+}
 </style>
 </head>
 <body>
-<header class="nav">
-  <a class="brand" href="./"><img src="/_ext/framerusercontent.com/assets/n1gPT2YNPxkqGVM7Rjuo1dxwEiM.png" alt="Logo"><span>Taro Carbon</span></a>
-  <nav class="links">
-    <a href="./">HOME</a>
-    <a class="keep" href="./#pro">PROJECTS</a>
-    <a href="./Contact">CONTACT</a>
-  </nav>
-</header>
+<div style="width: 100%; background: #1F2020; color: #FDFBF3; font-family: Inter, sans-serif">
 
-<main>
-  <div class="hero">
-    <img src="/assets/training-hero.jpg" srcset="/assets/training-hero-1000.jpg 1000w, /assets/training-hero.jpg 2400w" sizes="100vw" alt="Farmers harvesting a field">
-    <div class="hero-text">
-      <h1 class="appear">Agricultural Training Series</h1>
-      <p class="appear d2">Free hands-on Saturday classes for Oʻahu farmers. January 16 to February 13, 2027 in Wahiawā and Waimānalo.</p>
-    </div>
-  </div>
-
-  <section id="program">
-    <div class="wrap grid-2">
-      <div><p class="label">Program</p></div>
-      <div class="body">
-        <h2>Tools you can use on your farm the next day</h2>
-        <p style="margin-top:28px">The Agricultural Training Series is five Saturdays of hands-on classes for farmers and ranchers on Oʻahu. You learn to test your own soil and get the exact steps to register your farm with the USDA. You also meet other growers from around Oʻahu.</p>
-        <p>Pick the classes that fit your farm. You don't have to attend all five. Every class is free.</p>
-        <p>The series is open to new and experienced growers. Many farmers on the island are running their own land for the first time. Each class gives you a clear first step to take when you get home.</p>
+  <!-- Hero -->
+  <header style="position: relative; min-height: 760px; display: flex; flex-direction: column; overflow: hidden">
+    <img src="/assets/training/hero-field.jpg" fetchpriority="high" alt="Rows of green crops on an Oʻahu farm under a blue sky" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+    <div style="position: absolute; inset: 0; background: rgba(20, 21, 21, 0.45)"></div>
+    <nav style="position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 40px 48px 0">
+      <a href="./" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #FFFFFF">
+        <img src="/assets/training/taro-carbon-mark.png" alt="" style="width: 46px; height: 44px">
+        <span style="font-family: Actor, sans-serif; font-size: 25px">Taro Carbon</span>
+      </a>
+      <div style="display: flex; gap: 40px; font-size: 15px; letter-spacing: 0.06em">
+        <a href="./" style="color: #FFFFFF; text-decoration: none">HOME</a>
+        <a href="./#pro" style="color: #FFFFFF; text-decoration: none">PROJECTS</a>
+        <a href="./Contact" style="color: #FFFFFF; text-decoration: none">CONTACT</a>
+      </div>
+    </nav>
+    <div style="position: relative; margin-top: auto; padding: 0 48px 72px; max-width: 980px">
+      <p style="margin: 0 0 18px; font-family: Chivo, sans-serif; font-size: 15px; letter-spacing: 0.1em; color: #FDFBF3">FRIENDS OF WAIMĀNALO × TARO CARBON</p>
+      <h1 style="margin: 0 0 22px; font-family: Lora, serif; font-weight: 400; font-size: 64px; line-height: 1.12; letter-spacing: 0.01em; color: #FFFFFF">Agricultural Training Series</h1>
+      <p style="margin: 0 0 32px; font-size: 20px; line-height: 1.5; color: #FDFBF3; max-width: 680px">Free hands-on Saturday classes for Oʻahu farmers from January 16 to February 13, 2027 in Wahiawā and Waimānalo.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px">
+        <a href="https://forms.gle/W9ccJX9oLsUbiGx28" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #FDFBF3; color: #1F2020; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px">RSVP for a class</a>
+        <a href="#classes" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #FFFFFF; color: #FFFFFF; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px">See the classes</a>
       </div>
     </div>
-    <div class="wrap callouts">
-      <div class="callout"><strong>Free</strong><span>Funded by a USDA NIFA grant. Lunch, snacks and drinks are provided.</span></div>
-      <div class="callout"><strong>Choose your classes</strong><span>Come to one class or all five. RSVP for the Saturdays you plan to attend.</span></div>
-      <div class="callout"><strong>Hands-on</strong><span>At-home soil tests, grant tools and a fishpond restoration field trip.</span></div>
-    </div>
-  </section>
+  </header>
 
-  <section class="partners" id="partners">
-    <div class="wrap">
-      <p class="label">Partners</p>
-      <h2>Who runs the series</h2>
-      <div class="partner-grid">
-        <div class="partner">
-          <h3>Friends of Waimānalo</h3>
-          <p>Friends of Waimānalo is a 501(c)(3) nonprofit that runs workforce development, trades training, regenerative agriculture and Hawaiian cultural education programs. Friends of Waimānalo leads the series and holds the grant.</p>
+  <!-- Partners -->
+  <section style="padding: 104px 48px 104px">
+    <div style="max-width: 1344px; margin: 0 auto">
+      <div style="height: 1px; background: rgba(253, 251, 243, 0.85); margin-bottom: 20px"></div>
+      <h2 style="margin: 0 0 12px; font-family: Lora, serif; font-weight: 600; font-size: 54px; color: #FDFBF3">Partners</h2>
+      <p style="margin: 0 0 48px; font-size: 15px; font-weight: 700; color: #FFFFFF">Meet the organizations and people who teach and run the&nbsp; series.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 48px 32px">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/bennett-liu.jpg" alt="Bennett Liu" style="width: 140px; height: 140px; object-fit: cover; object-position: 48% 30%; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Bennett Liu</span>
+          <span style="font-size: 14px; color: #C9C6BC">Taro Carbon</span>
         </div>
-        <div class="partner">
-          <h3>USDA NIFA</h3>
-          <p>The USDA National Institute of Food and Agriculture funds the series so farmers can attend for free.</p>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/brittany-gallahan.jpg" alt="Brittany Gallahan" style="width: 140px; height: 140px; object-fit: cover; object-position: center center; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Brittany Gallahan</span>
+          <span style="font-size: 14px; color: #C9C6BC">Taro Carbon, Elevated Foods</span>
         </div>
-        <div class="partner">
-          <h3>Taro Carbon</h3>
-          <p>Taro Carbon is a nonprofit that teaches soil health, climate-smart agriculture and carbon markets to underserved farmers, veterans and Indigenous communities. Taro Carbon wrote the course materials and teaches the classes with guest speakers from Oʻahu.</p>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/scotty-wong.jpg" alt="Scotty Wong" style="width: 140px; height: 140px; object-fit: cover; object-position: center top; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Scotty Wong</span>
+          <span style="font-size: 14px; color: #C9C6BC">Friends of Waimānalo, Ke Alaula</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/scotty-reis-moniz.jpg" alt="Scotty Reis-Moniz" style="width: 140px; height: 140px; object-fit: cover; object-position: center top; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Scotty Reis-Moniz</span>
+          <span style="font-size: 14px; color: #C9C6BC">Friends of Waimānalo, Ke Alaula</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/sidney-higa.jpg" alt="Sidney Higa" style="width: 140px; height: 140px; object-fit: cover; object-position: center top; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Sidney Higa</span>
+          <span style="font-size: 14px; color: #C9C6BC">Friends of Waimānalo, Sustainable Energy Hawaiʻi</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/keoni-ford.jpg" alt="Keoni Ford" style="width: 140px; height: 140px; object-fit: cover; object-position: center top; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Keoni Ford</span>
+          <span style="font-size: 14px; color: #C9C6BC">Sustainable Energy Hawaiʻi</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/christian-zuckerman.jpg" alt="Christian Zuckerman" style="width: 140px; height: 140px; object-fit: cover; object-position: center top; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Christian Zuckerman</span>
+          <span style="font-size: 14px; color: #C9C6BC">Hawaiʻi Farmers Union Foundation</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/ikaika-rogerson.jpg" alt="Ikaika Rogerson" style="width: 140px; height: 140px; object-fit: cover; object-position: center 40%; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Ikaika Rogerson</span>
+          <span style="font-size: 14px; color: #C9C6BC">Ke Kula Nui O Waimānalo</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <img loading="lazy" decoding="async" src="/assets/training/pandu-wirabuana.jpg" alt="Pandu Wirabuana" style="width: 140px; height: 140px; object-fit: cover; object-position: center 30%; border-radius: 50%; margin-bottom: 12px">
+          <span style="font-size: 18px; font-weight: 700; color: #FFFFFF">Pandu Wirabuana</span>
+          <span style="font-size: 14px; color: #C9C6BC">University of Hawaiʻi at Mānoa</span>
+        </div>
+      </div>
+
+      <div style="margin-top: 88px; padding-top: 48px; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 24px; align-items: start">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/friends-of-waimanalo.png" alt="Friends of Waimānalo logo" style="max-width: 150px; height: 96px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">Friends of Waimānalo</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/taro-carbon.png" alt="Taro Carbon logo" style="max-width: 150px; height: 96px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">Taro Carbon</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/usda.svg" alt="USDA logo" style="max-width: 150px; height: 80px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">USDA NIFA</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/north-shore-chamber.png" alt="North Shore Chamber of Commerce logo" style="max-width: 150px; height: 104px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">North Shore Chamber of Commerce</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/uh-manoa.png" alt="University of Hawaiʻi at Mānoa seal" style="max-width: 150px; height: 100px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">University of Hawaiʻi at Mānoa</span>
+          </div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+            <div style="height: 104px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="/assets/training/ke-alaula-farms.png" alt="Ke Alaula Farms logo" style="max-width: 150px; height: 96px; object-fit: contain"></div>
+            <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #FDFBF3">Ke Alaula Farms</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="classes">
-    <div class="wrap">
-      <p class="label">Classes</p>
-      <h2>What each Saturday covers</h2>
-      <div class="body" style="margin-top:28px; max-width:880px">
-        <p>Each Saturday covers one topic from morning to late afternoon. Lunch is a chance to talk with instructors and other growers. Each class ends with a short quiz and survey. Your answers shape the next round of classes.</p>
+  <!-- Classes -->
+  <section id="classes" style="padding: 0 48px 112px">
+    <div style="max-width: 1344px; margin: 0 auto">
+      <div style="height: 1px; background: rgba(253, 251, 243, 0.85); margin-bottom: 20px"></div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 48px; margin-bottom: 40px">
+        <h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 54px; color: #FDFBF3">The Classes</h2>
+        
       </div>
-      <div class="classes">
-        <article class="class">
-          <div class="class-date"><div class="n">16</div><div class="d">Sat, Jan</div></div>
-          <div class="class-body">
-            <h3>Soil Health 101</h3>
-            <p>Learn what is in your soil and how to improve the soil. The day covers soil chemistry and nutrients, the life in your soil, pH and moisture, and how to build healthy soil over time.</p>
-            <p class="hands">In class you run a mason jar texture test, use at-home pH and nutrient kits and do a worm count. You can repeat each test on your own farm.</p>
-            <p class="takeaway">You'll be able to test your own soil at home.</p>
-          </div>
-        </article>
-        <article class="class">
-          <div class="class-date"><div class="n">23</div><div class="d">Sat, Jan</div></div>
-          <div class="class-body">
-            <h3>USDA and NRCS Farm Resources</h3>
-            <p>Find out which USDA and NRCS programs fit your farm. Registering your farm with the USDA Farm Service Agency is the first step. Registration opens up programs like EQIP that help pay for hoop houses, irrigation, cover crops and equipment.</p>
-            <p class="hands">Christian Zuckerman applied for USDA conservation programs for his own farm and will share how he did it. You also practice on grants.gov and use AI to describe your project in a grant application. You'll try free tools like COMET-Planner and Web Soil Survey too.</p>
-            <p class="takeaway">You'll go home with the exact steps to register your farm and a plan to find, apply for and secure grants.</p>
-          </div>
-        </article>
-        <article class="class">
-          <div class="class-date"><div class="n">30</div><div class="d">Sat, Jan</div></div>
-          <div class="class-body">
-            <h3>Building Farm Resilience</h3>
-            <p>Look at climate projections for Hawaiʻi and what the projections mean for your crops.</p>
-            <p class="hands">Friends of Waimānalo leads an afternoon session on finding critical resources through your community. A network of growers can share equipment, information and grant applications after a storm.</p>
-            <p class="takeaway">You'll know where to find resources and who to call for help.</p>
-          </div>
-        </article>
-        <article class="class">
-          <div class="class-date"><div class="n">6</div><div class="d">Sat, Feb</div></div>
-          <div class="class-body">
-            <h3>Hawaiian Cultural Farming Practices</h3>
-            <p>The morning covers the history of Hawaiian farming practices. After lunch the class travels to Kaiʻona Beach for hands-on fishpond and limu restoration.</p>
-            <p class="takeaway">You'll have worked on fishpond and limu restoration yourself.</p>
-          </div>
-        </article>
-        <article class="class">
-          <div class="class-date"><div class="n">13</div><div class="d">Sat, Feb</div></div>
-          <div class="class-body">
-            <h3>Carbon Credits 101</h3>
-            <p>Learn what a carbon credit is and how carbon markets work. The day covers how to plan a carbon project and how results get measured and verified. Local biochar partners join the class. The day ends with a session on making compost.</p>
-            <p class="takeaway">You'll understand what carbon markets could mean for your farm.</p>
-          </div>
-        </article>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 0; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: Lora, serif; font-size: 56px; line-height: 1; color: #FDFBF3">16</span>
+          <span style="font-family: Chivo, sans-serif; font-size: 14px; letter-spacing: 0.1em; color: #C9C6BC">SAT · JAN</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+          <h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #FFFFFF">Soil Health 101</h3>
+          <p style="margin: 0; font-size: 15px; font-weight: 500; line-height: 1.5; color: #FDFBF3">9:30 am to 5 pm · 1325 Whitmore Ave, Wahiawā</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D8D5CB">Learn what is in your soil and how to improve your soil. The day covers soil chemistry and nutrients, soil life, pH and moisture. You will run a mason jar texture test, look at degraded and healthy soils under a microscope, and use at-home pH and nutrient kits and do a worm count so you can test the soil on your own farm.</p>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column">
+          <span style="font-family: Chivo, sans-serif; font-size: 13px; letter-spacing: 0.1em; color: #C9C6BC; padding-bottom: 10px">THE DAY</span>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">9:30 am - 10 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Welcome and introductions</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10 am - 10:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">What is soil?</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10:30 am - 11 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Coffee break</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">11 am - 12 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Soil chemistry and nutrient management</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">12 pm - 1 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Lunch</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">1 pm - 2 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Soil ecology and biological activity</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2 pm - 3 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">pH, simple soil nutrient tests and soil moisture</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">3 pm - 3:15 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Break</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">3:15 pm - 4 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Soil under a microscope and keystone species</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4 pm - 4:30 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Building and keeping healthy soil</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4:30 pm - 5 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Knowledge check and survey</span></div>
+              </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 0; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: Lora, serif; font-size: 56px; line-height: 1; color: #FDFBF3">23</span>
+          <span style="font-family: Chivo, sans-serif; font-size: 14px; letter-spacing: 0.1em; color: #C9C6BC">SAT · JAN</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+          <h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #FFFFFF">USDA and NRCS Farm Resources</h3>
+          <p style="margin: 0; font-size: 15px; font-weight: 500; line-height: 1.5; color: #FDFBF3">10 am to 5 pm · 1325 Whitmore Ave, Wahiawā</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D8D5CB">Find out which USDA and NRCS programs fit your farm. You get the exact steps to register with the USDA Farm Service Agency, the first step toward programs like EQIP that help pay for hoop houses, irrigation, cover crops and equipment. You also practice on grants.gov and map out how to find, apply for and get grant funding.</p>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column">
+          <span style="font-family: Chivo, sans-serif; font-size: 13px; letter-spacing: 0.1em; color: #C9C6BC; padding-bottom: 10px">THE DAY</span>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10 am - 10:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Introduction to USDA and NRCS</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10:30 am - 11:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">USDA programs to watch for on Oʻahu</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">11:30 am - 12 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Using grants.gov and local agents for help</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">12 pm - 1 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Lunch</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">1 pm - 2 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">USDA farmer registration and conservation biochar</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2 pm - 2:30 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Using grants.gov and local agents for help (part 2)</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2:30 pm - 2:45 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Break</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2:45 pm - 3:45 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Describing your project with AI</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">3:45 pm - 4:30 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Free tools: COMET-Planner and Web Soil Survey</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4:30 pm - 5 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Knowledge check and survey</span></div>
+              </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 0; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: Lora, serif; font-size: 56px; line-height: 1; color: #FDFBF3">30</span>
+          <span style="font-family: Chivo, sans-serif; font-size: 14px; letter-spacing: 0.1em; color: #C9C6BC">SAT · JAN</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+          <h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #FFFFFF">Building Farm Resilience</h3>
+          <p style="margin: 0; font-size: 15px; font-weight: 500; line-height: 1.5; color: #FDFBF3">10 am to 5 pm · 1325 Whitmore Ave, Wahiawā</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D8D5CB">Look at climate projections for Hawaiʻi and what the projections mean for your crops. You learn to spot the assets on your farm most at risk, how to build resilience into your operation, and how to find critical resources through your community.</p>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column">
+          <span style="font-family: Chivo, sans-serif; font-size: 13px; letter-spacing: 0.1em; color: #C9C6BC; padding-bottom: 10px">THE DAY</span>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10 am - 10:45 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Hawaiʻi climate scenarios</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10:45 am - 11:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">How climate change affects farming</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">11:30 am - 12 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Finding the assets most at risk</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">12 pm - 1 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Lunch</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2 pm - 3 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Building resilience into your operation</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">3 pm - 4 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Finding critical resources through your community</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4 pm - 4:15 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Break</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4:15 pm - 4:30 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Wrap-up</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4:30 pm - 5 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Knowledge check and survey</span></div>
+              </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 0; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: Lora, serif; font-size: 56px; line-height: 1; color: #FDFBF3">6</span>
+          <span style="font-family: Chivo, sans-serif; font-size: 14px; letter-spacing: 0.1em; color: #C9C6BC">SAT · FEB</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+          <h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #FFFFFF">Hawaiian Cultural Farming Practices</h3>
+          <p style="margin: 0; font-size: 15px; font-weight: 500; line-height: 1.5; color: #FDFBF3">10 am to 5 pm · 41-902 Oluolu St, Waimānalo, then Kaiʻona Beach</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D8D5CB">The morning covers the history of Hawaiian farming practices. After lunch the class travels to Kaiʻona Beach for hands-on fishpond and limu restoration with Ikaika Rogerson.</p>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column">
+          <span style="font-family: Chivo, sans-serif; font-size: 13px; letter-spacing: 0.1em; color: #C9C6BC; padding-bottom: 10px">THE DAY</span>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10 am - 10:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Introduction to Hawaiian cultural practices</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10:30 am - 11:15 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">History of Hawaiian cultural practices</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">11:15 am - 12 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Knowledge check and survey</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">12 pm - 1 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Lunch and travel to the field trip</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">1 pm - 5 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Fishpond and limu restoration</span></div>
+              </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 0; border-top: 1px solid rgba(253, 251, 243, 0.2)">
+        <div style="flex: 0 0 120px; display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: Lora, serif; font-size: 56px; line-height: 1; color: #FDFBF3">13</span>
+          <span style="font-family: Chivo, sans-serif; font-size: 14px; letter-spacing: 0.1em; color: #C9C6BC">SAT · FEB</span>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+          <h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 32px; line-height: 1.2; color: #FFFFFF">Carbon Credits 101</h3>
+          <p style="margin: 0; font-size: 15px; font-weight: 500; line-height: 1.5; color: #FDFBF3">10 am to 4:30 pm · 1325 Whitmore Ave, Wahiawā</p>
+          <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #D8D5CB">Learn what a carbon credit is and how carbon markets work. You will walk through planning a carbon project and how results get measured, reported and verified. Local biochar partners join the class. The day ends with a session on compost.</p>
+        </div>
+        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column">
+          <span style="font-family: Chivo, sans-serif; font-size: 13px; letter-spacing: 0.1em; color: #C9C6BC; padding-bottom: 10px">THE DAY</span>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10 am - 10:45 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">What a carbon credit is: chemistry, durability, additionality and accounting</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">10:45 am - 11:30 am</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">How carbon markets work</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">11:30 am - 12 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">How to develop a carbon credit project</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">12 pm - 1 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Lunch</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">1 pm - 1:45 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Measuring, monitoring, reporting and verification</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">1:45 pm - 2:45 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Biochar partnerships</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">2:45 pm - 3:45 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Compost basics</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">3:45 pm - 4 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Wrap-up</span></div>
+              </div>
+              <div style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-top: 1px solid rgba(253, 251, 243, 0.12)">
+                <span style="font-size: 14px; font-weight: 500; color: #FDFBF3">4 pm - 4:30 pm</span>
+                <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; line-height: 1.4; color: #FFFFFF">Knowledge check and survey</span></div>
+              </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="partners" id="schedule">
-    <div class="wrap">
-      <p class="label">Schedule</p>
-      <h2>Dates and locations</h2>
-      <table class="sched">
-        <thead><tr><th>Date</th><th>Class</th><th>Time</th><th>Location</th></tr></thead>
-        <tbody>
-          <tr><td>Sat, Jan 16, 2027</td><td>Soil Health 101</td><td>9:30 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
-          <tr><td>Sat, Jan 23, 2027</td><td>USDA and NRCS Farm Resources</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
-          <tr><td>Sat, Jan 30, 2027</td><td>Building Farm Resilience</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
-          <tr><td>Sat, Feb 6, 2027</td><td>Hawaiian Cultural Farming Practices</td><td>10 am to 5 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=41-902+Oluolu+St+Waimanalo+HI+96795" target="_blank" rel="noopener">41-902 Oluolu St, Waimānalo, HI 96795</a> (morning) and Kaiʻona Beach (afternoon)</td></tr>
-          <tr><td>Sat, Feb 13, 2027</td><td>Carbon Credits 101</td><td>10 am to 4:30 pm</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=1325+Whitmore+Ave+Wahiawa+HI+96786" target="_blank" rel="noopener">1325 Whitmore Ave, Wahiawā</a></td></tr>
-        </tbody>
-      </table>
-      <p class="note">Lunch, snacks and drinks are provided at every class.</p>
-    </div>
-  </section>
-
-  <section class="rsvp" id="rsvp">
-    <div class="wrap">
-      <p class="label">RSVP</p>
-      <h2>Save your seat</h2>
-      <div class="body">
-        <p>RSVP for the classes you plan to attend so we know how many lunches to order. Questions about the classes? Send us a message. We'll get back to you within 1 to 3 business days.</p>
+  <!-- RSVP / contact -->
+  <section style="background: #FDFBF3; color: #1F2020; padding: 104px 48px">
+    <div style="max-width: 1344px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end">
+      <div style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <h2 style="margin: 0; font-family: Lora, serif; font-weight: 400; font-size: 60px; line-height: 1.1; color: #000000">Save your seat</h2>
+        <p style="margin: 14px 0 0; font-size: 20px; font-weight: 500; color: #1F2020">RSVP for one, some or all of the classes</p>
       </div>
-      <div class="buttons">
-        <a class="btn-green" href="https://forms.gle/W9ccJX9oLsUbiGx28" target="_blank" rel="noopener">RSVP on Google Forms</a>
-        <a class="btn-brown" href="./Contact">Contact us</a>
+      <div style="flex: 1 1 320px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: flex-end">
+        <a href="https://forms.gle/W9ccJX9oLsUbiGx28" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #1F2020; color: #FDFBF3; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 999px">RSVP</a>
+        <a href="./Contact" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid #1F2020; color: #1F2020; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 999px">Contact us</a>
       </div>
     </div>
   </section>
-</main>
 
-<footer>
-  <nav>
-    <a href="./">Home</a>
-    <a href="./">Projects</a>
-    <a href="./Contact">Contact</a>
-  </nav>
-  <img class="big-logo" src="/_ext/framerusercontent.com/images/sd-1024/6qwzogIvqAqOhPPxGqyYN5qyW8.png" alt="Taro Carbon">
-</footer>
+  <!-- Footer -->
+  <footer style="background: #000000; padding: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: flex-start">
+    <div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+      <a href="./" style="color: #FFFFFF; text-decoration: none">Home</a>
+      <a href="./Reforestation" style="color: #FFFFFF; text-decoration: none">Projects</a>
+      <a href="./Contact" style="color: #FFFFFF; text-decoration: none">Contact</a>
+    </div>
+    <span style="font-family: Actor, sans-serif; font-size: 22px; color: #FFFFFF">Taro Carbon</span>
+  </footer>
+</div>
 </body>
 </html>
